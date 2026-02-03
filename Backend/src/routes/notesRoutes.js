@@ -3,14 +3,16 @@ import {
     createNote, 
     deleteNote, 
     getAllNotes, 
-    updateNote 
+    updateNote,
+    getNoteById
 } from '../controllers/notesController.js';
 
 const router = express.Router();
 
 router.get("/", getAllNotes);
-router.post("/", createNote)
-router.put("/:id", updateNote)
+router.post("/", createNote);
+router.get("/:id", getNoteById);
+router.put("/:id", updateNote);
 router.delete("/:id", deleteNote);
 
 export default router;
