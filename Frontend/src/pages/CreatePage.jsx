@@ -68,10 +68,9 @@ const CreatePage = () => {
                   <label className="label">
                     <span className="label-text">Content</span>
                   </label>
-                  <input 
-                    type="text"
+                  <textarea 
                     placeholder="Note Title"
-                    className="input input-bordered"
+                    className="textarea textarea-bordered h-32"
                     value={content}
                     onChange={(e) => setContent(e.target.value)}
                   />
